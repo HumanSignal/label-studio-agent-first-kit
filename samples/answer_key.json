@@ -1,0 +1,98 @@
+{
+  "01_northwind_software.pdf": {
+    "governingLaw": "California",
+    "terminationForConvenience": "Not stated",
+    "capOnLiability": "Yes",
+    "nonCompete": "Yes",
+    "expirationDate": "2028-02-12",
+    "renewalTerm": "Automatic 1-year renewals unless 60 days' notice"
+  },
+  "02_bluefin_software.pdf": {
+    "governingLaw": "England and Wales",
+    "terminationForConvenience": "Yes",
+    "capOnLiability": "No",
+    "nonCompete": "No",
+    "expirationDate": "2026-04-03",
+    "renewalTerm": "One 2-year renewal by mutual agreement"
+  },
+  "03_cedar_master.pdf": {
+    "governingLaw": "New York",
+    "terminationForConvenience": "Not stated",
+    "capOnLiability": "Not stated",
+    "nonCompete": "Not stated",
+    "expirationDate": "2025-10-19",
+    "renewalTerm": "Automatic 1-year renewals unless 60 days' notice"
+  },
+  "04_harbor_master.pdf": {
+    "governingLaw": "Other",
+    "terminationForConvenience": "Yes",
+    "capOnLiability": "No",
+    "nonCompete": "No",
+    "expirationDate": "2026-09-04",
+    "renewalTerm": "One 2-year renewal by mutual agreement"
+  },
+  "05_lumen_software.pdf": {
+    "governingLaw": "England and Wales",
+    "terminationForConvenience": "Not stated",
+    "capOnLiability": "Not stated",
+    "nonCompete": "Not stated",
+    "expirationDate": "2026-06-04",
+    "renewalTerm": "No renewal"
+  },
+  "06_orchid_distribution.pdf": {
+    "governingLaw": "England and Wales",
+    "terminationForConvenience": "Not stated",
+    "capOnLiability": "Yes",
+    "nonCompete": "No",
+    "expirationDate": "2027-09-14",
+    "renewalTerm": "One 2-year renewal by mutual agreement"
+  },
+  "07_granite_consulting.pdf": {
+    "governingLaw": "Delaware",
+    "terminationForConvenience": "No",
+    "capOnLiability": "Yes",
+    "nonCompete": "Yes",
+    "expirationDate": "2028-04-03",
+    "renewalTerm": "One 2-year renewal by mutual agreement"
+  },
+  "08_silverline_consulting.pdf": {
+    "governingLaw": "Delaware",
+    "terminationForConvenience": "Not stated",
+    "capOnLiability": "No",
+    "nonCompete": "No",
+    "expirationDate": "2028-02-04",
+    "renewalTerm": "One 2-year renewal by mutual agreement"
+  },
+  "09_maple_supply.pdf": {
+    "governingLaw": "New York",
+    "terminationForConvenience": "No",
+    "capOnLiability": "No",
+    "nonCompete": "Yes",
+    "expirationDate": "2028-02-25",
+    "renewalTerm": "No renewal"
+  },
+  "10_quarry_supply.pdf": {
+    "governingLaw": "Delaware",
+    "terminationForConvenience": "Not stated",
+    "capOnLiability": "No",
+    "nonCompete": "Not stated",
+    "expirationDate": "2025-02-27",
+    "renewalTerm": "One 2-year renewal by mutual agreement"
+  },
+  "11_tidewater_data.pdf": {
+    "governingLaw": "England and Wales",
+    "terminationForConvenience": "Yes",
+    "capOnLiability": "Not stated",
+    "nonCompete": "Not stated",
+    "expirationDate": "2027-11-19",
+    "renewalTerm": "One 2-year renewal by mutual agreement"
+  },
+  "12_juniper_consulting.pdf": {
+    "governingLaw": "Delaware",
+    "terminationForConvenience": "Yes",
+    "capOnLiability": "No",
+    "nonCompete": "No",
+    "expirationDate": "2025-10-04",
+    "renewalTerm": "Automatic 1-year renewals unless 60 days' notice"
+  }
+}

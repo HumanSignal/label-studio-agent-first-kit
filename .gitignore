@@ -1,0 +1,8 @@
+.env
+.venv/
+exports/*
+!exports/.gitkeep
+state.json
+Screen.jsx.ls-interface.json
+__pycache__/
+.DS_Store

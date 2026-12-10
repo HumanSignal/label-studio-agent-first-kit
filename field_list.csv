@@ -1,0 +1,7 @@
+field,type,allowed answers
+Governing law,choice,England and Wales; New York; Delaware; California; Other
+Termination for convenience,choice,Yes; No; Not stated
+Cap on liability,choice,Yes; No; Not stated
+Non-compete,choice,Yes; No; Not stated
+Expiration date,date,
+Renewal term,text,

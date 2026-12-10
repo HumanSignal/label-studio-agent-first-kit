@@ -1,0 +1,4 @@
+{
+  "annotators": ["ana@acme.com", "raj@acme.com", "tom@acme.com"],
+  "reviewers": ["cecila@acme.com", "jim@acme.com"]
+}

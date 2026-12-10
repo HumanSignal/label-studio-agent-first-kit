@@ -1,0 +1,5 @@
+label-studio-sdk>=2.1.6
+python-dotenv
+pypdf
+requests
+reportlab  # only for scripts/make_samples.py

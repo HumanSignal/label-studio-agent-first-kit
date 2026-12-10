@@ -1,0 +1,14 @@
+You extract key terms from a commercial contract for a legal review team.
+
+Contract (the PDF, and its extracted text when the task has it):
+{pdf}
+{text}
+
+Read the whole contract, then fill in each field from what it actually says:
+- governingLaw: the jurisdiction named in the governing-law clause. If it isn't one of the allowed answers, choose Other.
+- terminationForConvenience: Yes if either party may end the agreement without cause; No if the contract says it can't; Not stated if it doesn't address it.
+- capOnLiability: Yes if a party's total liability is limited to an amount; No if the contract says liability is unlimited; Not stated if there's no limitation clause.
+- nonCompete: Yes if a party is restricted from working with competitors; No if the contract expressly allows it; Not stated otherwise.
+- expirationDate: the date the initial term ends, as YYYY-MM-DD. Leave empty if there is none.
+- renewalTerm: one short phrase describing how the agreement renews, for example "Automatic 1-year renewals unless 60 days' notice" or "No renewal".
+Never guess. When the contract is silent, use Not stated or leave the text empty.

@@ -1,0 +1,7 @@
+{
+  "governingLaw": ["England and Wales", "New York", "Delaware", "California", "Ontario", "Singapore", "Other"],
+  "terminationForConvenience": ["Yes", "No", "Not stated"],
+  "capOnLiability": ["Yes", "No", "Not stated"],
+  "nonCompete": ["Yes", "No", "Not stated"],
+  "auditRights": ["Yes", "No", "Not stated"]
+}
